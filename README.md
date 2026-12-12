@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @DeepuVarma1999
 - 👀 I’m interested in singing,dancing,reading books
-- 🌱 I’m currently working in TCS, Hyderabad.
+- 🌱 I’m currently working in TCS as Java Developer, Hyderabad.
 - 📫 How to reach me-mail me on deepikachittari@gmail.com
 - ⚡ Nature lover,prefer loneliness
 
